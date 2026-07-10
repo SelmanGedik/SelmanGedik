@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Selman Gedik! 👋
 
-<!--
-**SelmanGedik/SelmanGedik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer & Creative Problem Solver**
 
-Here are some ideas to get you started:
+I have been passionate about technology and software since I was a child, and I have dedicated my career to crafting impactful digital solutions. Currently, I focus on building scalable web applications and mobile experiences, while also creating commercial visual assets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack & Skills
+* **Backend:** C#, ASP.NET, MongoDB
+* **Mobile:** Flutter (iOS & Android)
+* **Web:** HTML, CSS, JavaScript
+* **Design & Creative:** Adobe Photoshop, After Effects
+* **Digital Assets:** Stock Photography & Videography (Shutterstock, Adobe Stock contributor)
+
+### 🚀 About Me
+* Currently working as a Front-end Developer at Hitit University.
+* I thrive on solving complex technical challenges and turning ideas into reality.
+* Always learning, always building, and always looking to connect with like-minded developers.
+
+📫 **Let's connect!** Feel free to reach out for collaborations, professional networking, or just to chat about tech.
