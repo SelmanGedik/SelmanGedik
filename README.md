@@ -1,6 +1,6 @@
 # Hi there, I'm Selman Gedik! 👋
 
-**Software Engineer & Creative Problem Solver**
+**Web & Mobile Developer**
 
 I have been passionate about technology and software since I was a child, and I have dedicated my career to crafting impactful digital solutions. Currently, I focus on building scalable web applications and mobile experiences, while also creating commercial visual assets.
 
